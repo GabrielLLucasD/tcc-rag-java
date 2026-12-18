@@ -1,0 +1,52 @@
+{
+  "frozen_before_final_grading": "2026-11-03T20:53:10.866053+00:00",
+  "judge": {
+    "name": "qwen3:4b-instruct-2507-q4_K_M",
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "modified_at": "2026-10-25T20:17:54.7091434-03:00",
+    "size": 2497293803,
+    "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "tools",
+      "thinking",
+      "completion"
+    ]
+  },
+  "selection_plan": "plano-selecao-juiz-v7.json",
+  "generation_manifest": "manifest-geracao-final.json",
+  "generation_precedes_judge_selection": true,
+  "selection_uses_final_answers": false,
+  "human_independent_validation": false,
+  "software_sha256": {
+    "coletar.py": "785bc5eaf586f632b2e821ddbe01f818ede7d4b6fd075e92b3d58516c9897be1",
+    "juiz_duas_etapas.py": "952ca8d2b798326f053da90dc1466fbc38b432cecda8b7e324e1ae4e2b64a582",
+    "calibrar_escopo.py": "8d23f06d1df8c7915a5dc35ad90d83fbd568e920add441ccc3a8c22a8b477f0a",
+    "calibrar_cobertura.py": "491c192f9216a4e0425355e8617bb642c77ff217be613e3403da923db8ab9941",
+    "analisar.py": "c2eb83ab7a071e607c1ed9809a500865087b5e12710d69b79445f99feb3a84a5",
+    "finalizar_resultados.py": "2bb383e8b00883d79837f35f5fc774e569144ab99e13504bd20c6f493fa449c1",
+    "avaliar_final.py": "463e81a94cd72bb2bf010d5f2a567e9c82dcc0b91ec7aa8716d816c1d9c1d6f7"
+  },
+  "faithfulness_records_expected": 600,
+  "coverage_records_expected": 900,
+  "num_ctx": 6144,
+  "temperature": 0,
+  "seed": 42,
+  "limitations": [
+    "Calibrações básicas de desenvolvimento não estimam acurácia independente.",
+    "Notas automáticas estão condicionadas ao juiz e ao protocolo.",
+    "Gerador e avaliador Qwen usam pesos distintos, mas a mesma família; podem compartilhar vieses."
+  ]
+}

@@ -1,0 +1,86 @@
+spring:
+  application:
+    name: rag-backend
+  config:
+    import: optional:file:.env[.properties]
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:${DB_PORT:5433}/${DB_NAME:rag_tcc}}
+    username: ${DB_USER:rag}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 5
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate.jdbc.time_zone: UTC
+      # Serialização explícita de snapshot_json (rag_query) via Jackson.
+      hibernate.type.json_format_mapper: jackson
+  flyway:
+    enabled: true
+  servlet:
+    multipart:
+      max-file-size: 30MB
+      max-request-size: 30MB
+
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: ${SERVER_PORT:8080}
+  error:
+    include-message: never
+    include-stacktrace: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+rag:
+  evaluation:
+    enabled: ${RAG_EVALUATION_ENABLED:false}
+    base-url: ${OLLAMA_EVALUATION_BASE_URL:http://localhost:11434}
+    model: ${OLLAMA_EVALUATION_MODEL:gemma3:4b}
+    context-window: 16384
+    max-output-tokens: 4096
+    timeout: 900s
+    seed: 42
+  generation:
+    enabled: ${RAG_GENERATION_ENABLED:false}
+    base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+    model: ${OLLAMA_CHAT_MODEL:qwen3:8b}
+    temperature: 0.0
+    thinking: false
+    max-output-tokens: 512
+    context-window: 8192
+    max-context-tokens: 4000
+    timeout: 300s
+  embedding:
+    enabled: ${RAG_EMBEDDING_ENABLED:false}
+    base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+    model: ${OLLAMA_EMBEDDING_MODEL:}
+    dimension: 1024
+    timeout: 300s
+  storage:
+    directory: ${RAG_STORAGE_DIRECTORY:./data}
+  local-models:
+    enabled: ${RAG_LOCAL_MODELS_ENABLED:false}
+    directory: ${RAG_LOCAL_MODELS_DIRECTORY:./data/models}
+    threads: ${RAG_LOCAL_MODELS_THREADS:2}
+  chunking:
+    max-tokens: 350
+    overlap-tokens: 50
+  retrieval:
+    vector-candidates: 20
+    bm25-candidates: 20
+    rerank-candidates: 20
+    selected-chunks: 5
+    rrf-rank-constant: 60

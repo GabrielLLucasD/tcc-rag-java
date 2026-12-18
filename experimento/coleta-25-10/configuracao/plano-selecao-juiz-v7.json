@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-11-03T20:41:57.243933+00:00",
+  "version": "v7-required-source-ids",
+  "candidate": "qwen3:4b-instruct-2507-q4_K_M",
+  "change": "JSON anyOf branches enforce at least one valid source ID for SUPPORTED/CONTRADICTED and empty IDs for UNSUPPORTED. No IDs are filled by the program.",
+  "previous_attempt": "v6 pilot had 4 failures among 60 logical evaluations; original outputs retained.",
+  "approval": "All fixed scope, citation and coverage checks; then 60 pilot records with at most 3 technical failures, unchanged threshold.",
+  "selection_uses_final_answer_content": false,
+  "final_generation_unchanged": true,
+  "human_independent_validation": false,
+  "software_sha256": {
+    "juiz_duas_etapas.py": "952ca8d2b798326f053da90dc1466fbc38b432cecda8b7e324e1ae4e2b64a582",
+    "calibrar_escopo.py": "8d23f06d1df8c7915a5dc35ad90d83fbd568e920add441ccc3a8c22a8b477f0a",
+    "calibrar_cobertura.py": "491c192f9216a4e0425355e8617bb642c77ff217be613e3403da923db8ab9941",
+    "avaliar_final.py": "463e81a94cd72bb2bf010d5f2a567e9c82dcc0b91ec7aa8716d816c1d9c1d6f7"
+  }
+}

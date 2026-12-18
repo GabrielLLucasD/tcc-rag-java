@@ -1,0 +1,37 @@
+[
+  {
+    "corpus_id": "acessibilidade",
+    "filename": "EMAG.pdf",
+    "database_sha256": "04a290488345fa4f3e0d19be8a587aed8ec3566d4b46c976d4f80bf6de267b26",
+    "local_pdf_sha256": "04a290488345fa4f3e0d19be8a587aed8ec3566d4b46c976d4f80bf6de267b26",
+    "identical": true
+  },
+  {
+    "corpus_id": "alimentacao",
+    "filename": "guia-alimentar-para-a-populacao-brasileira_2014-1.pdf",
+    "database_sha256": "c9abefded671cafe914193c04f808df25dfaa315e5e744e477163fe24407f139",
+    "local_pdf_sha256": "c9abefded671cafe914193c04f808df25dfaa315e5e744e477163fe24407f139",
+    "identical": true
+  },
+  {
+    "corpus_id": "astronomia",
+    "filename": "45465-Lazzaro-final.pdf",
+    "database_sha256": "ce2497660406238b515f292e979d25443ef0a7c67a824fbda4786f4ef6a7a002",
+    "local_pdf_sha256": "ce2497660406238b515f292e979d25443ef0a7c67a824fbda4786f4ef6a7a002",
+    "identical": true
+  },
+  {
+    "corpus_id": "astronomia",
+    "filename": "45935-Valio-final.pdf",
+    "database_sha256": "be605c38e52c4106e28ab9183d513518ae7eedd80b8db26855e01eceef8e5073",
+    "local_pdf_sha256": "be605c38e52c4106e28ab9183d513518ae7eedd80b8db26855e01eceef8e5073",
+    "identical": true
+  },
+  {
+    "corpus_id": "astronomia",
+    "filename": "46010-Silva-final.pdf",
+    "database_sha256": "760415966cc59d8e0c350207744b4f65bfc3b4d05f99f3aa4cf79781bcb25bcb",
+    "local_pdf_sha256": "760415966cc59d8e0c350207744b4f65bfc3b4d05f99f3aa4cf79781bcb25bcb",
+    "identical": true
+  }
+]

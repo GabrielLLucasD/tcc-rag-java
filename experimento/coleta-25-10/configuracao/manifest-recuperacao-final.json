@@ -1,0 +1,55 @@
+{
+  "created_at": "2026-10-25T20:41:12.278938+00:00",
+  "bank_sha256": "f53a676e222bb39a03993412b590c8962be7f12de6c6caf7b72b40769f279d1e",
+  "embedding": {
+    "name": "bge-m3:latest",
+    "model": "bge-m3:latest",
+    "modified_at": "2026-10-25T16:05:09.4568243-03:00",
+    "size": 1157672605,
+    "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "bert",
+      "families": [
+        "bert"
+      ],
+      "parameter_size": "566.70M",
+      "quantization_level": "F16",
+      "context_length": 8192,
+      "embedding_length": 1024,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "embedding"
+    ]
+  },
+  "local_models_manifest": "embedding.model=BAAI/bge-m3\nembedding.revision=5617a9f61b028005a4858fdac845db406aefb181\nembedding/tokenizer.json.sha256=21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08\ngeneration.model=Qwen/Qwen3-8B\ngeneration.revision=b968826d9c46dd6066d109eabc6255188de91218\ngeneration/tokenizer.json.sha256=aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4\nreranker.model=onnx-community/bge-reranker-v2-m3-ONNX\nreranker.revision=6f5ff65298512715a1e669753bc754d2bc8f367b\nreranker/tokenizer.json.sha256=8bf8afbfd11306bd872018c53bfdf2e160a56f8edbcf49933324404791c148d3\nreranker/onnx/model.onnx.sha256=faae32b124a9d54afb7e89b5e9896e03c18a9552d56d1d6b273a709a83012486\nreranker/onnx/model.onnx_data.sha256=f009aa6c6cf21986fd7e0021fa66b20ccce27abc6900a57c7109c8496811bcbe\nreranker.precision=float32\nreranker.base-model=BAAI/bge-reranker-v2-m3\n",
+  "backend_jar_sha256": "cbe7873ed64478d227c4558584256d260d0afdd2c0c551b60ce6beaa15d26da8",
+  "collector_sha256": "31ef1c996bab7cbe86fcf5ac407df1e15466d7d19a4f4e6326170aecc18f83d1",
+  "retrieval": {
+    "strategies": [
+      "VECTOR",
+      "BM25",
+      "HYBRID",
+      "HYBRID_RERANK"
+    ],
+    "vector_candidates": 20,
+    "bm25_candidates": 20,
+    "rerank_candidates": 20,
+    "sent_chunks": 5,
+    "exported_context_budget_qwen_tokens": 3000,
+    "reranker_threads": 4,
+    "rrf_constant": 60
+  },
+  "runtime": "Windows; Java 25, aplicação alvo Java 21; PostgreSQL 17/pgvector no Ubuntu WSL",
+  "hardware": {
+    "cpu": "Intel Core i3-10100F",
+    "physical_cores": 4,
+    "logical_processors": 8,
+    "ram_gb": 16,
+    "gpu": "GTX 1050 Ti 4 GB"
+  },
+  "primary_response_metrics_frozen": false,
+  "note": "Nenhuma resposta final existe nesta fase. Julgamento ainda em diagnóstico do piloto."
+}

@@ -1,0 +1,29 @@
+# Configuração local e arquivos de trabalho
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.dump
+*.bundle
+*.log
+*.zip
+*.pdf
+*.pptx
+*.docx
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+deps/
+matplotlib-cache/
+*.onnx*
+arquivos/
+# Os scripts de coleta gravam material bruto no próprio diretório.
+/experimento/coleta-25-10/*.json
+/experimento/coleta-25-10/*.jsonl
+/experimento/coleta-25-10/*.csv
+/experimento/coleta-25-10/software-*/
+/experimento/coleta-25-10/piloto-*/

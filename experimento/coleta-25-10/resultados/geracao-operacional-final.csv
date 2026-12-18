@@ -1,0 +1,4 @@
+﻿condition_group;answers;median_call_s;mean_output_tokens;output_usage_records;pure_standard_abstentions
+Quatro estratégias;600;3.92949999999837;76.915;600;28
+Contexto vazio;150;0.4059999999990396;15.38;150;138
+Contexto de referência;150;1.9605000000010477;64.58666666666667;150;12

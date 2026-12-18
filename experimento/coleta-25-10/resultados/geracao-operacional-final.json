@@ -1,0 +1,37 @@
+{
+  "source_sha256": "fe126eb638f3f1d7fcbd58e3d7dbdd8bacbf43e87308d41b33843591e3b0ade7",
+  "records": 900,
+  "status": {
+    "SUCCEEDED": 900
+  },
+  "done_reasons": {
+    "stop": 900
+  },
+  "groups": [
+    {
+      "condition_group": "Quatro estratégias",
+      "answers": 600,
+      "median_call_s": 3.92949999999837,
+      "mean_output_tokens": 76.915,
+      "output_usage_records": 600,
+      "pure_standard_abstentions": 28
+    },
+    {
+      "condition_group": "Contexto vazio",
+      "answers": 150,
+      "median_call_s": 0.4059999999990396,
+      "mean_output_tokens": 15.38,
+      "output_usage_records": 150,
+      "pure_standard_abstentions": 138
+    },
+    {
+      "condition_group": "Contexto de referência",
+      "answers": 150,
+      "median_call_s": 1.9605000000010477,
+      "mean_output_tokens": 64.58666666666667,
+      "output_usage_records": 150,
+      "pure_standard_abstentions": 12
+    }
+  ],
+  "note": "Descritiva operacional; não representa fidelidade, correção ou cobertura."
+}

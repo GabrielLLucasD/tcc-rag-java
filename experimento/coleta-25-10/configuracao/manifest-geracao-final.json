@@ -1,0 +1,56 @@
+{
+  "frozen_before_generation": "2026-10-25T22:02:00.239760+00:00",
+  "questions": 150,
+  "conditions": [
+    "VECTOR",
+    "BM25",
+    "HYBRID",
+    "HYBRID_RERANK",
+    "NO_RETRIEVAL",
+    "REFERENCE_CONTEXT"
+  ],
+  "records_expected": 900,
+  "model": {
+    "name": "tcc-qwen3-1.7b-nothink:v1",
+    "model": "tcc-qwen3-1.7b-nothink:v1",
+    "modified_at": "2026-10-25T16:48:48.4880019-03:00",
+    "size": 1359291470,
+    "digest": "c7f1a990f87fab9eda6932638fb51241bf242b95b8cf42cc18f1616fd68b44be",
+    "details": {
+      "parent_model": "qwen3:1.7b",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "2.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 40960,
+      "embedding_length": 2048,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "tools",
+      "thinking",
+      "completion"
+    ]
+  },
+  "ollama": {
+    "version": "0.40.11"
+  },
+  "bank_file_sha256": "f53a676e222bb39a03993412b590c8962be7f12de6c6caf7b72b40769f279d1e",
+  "bank_text_sha256": "2f74d125a72124dcbf864d2a697ff8052299013a6e32715645f3eecc943b6f45",
+  "collector_sha256": "785bc5eaf586f632b2e821ddbe01f818ede7d4b6fd075e92b3d58516c9897be1",
+  "prompt_sha256": "a8837d2ca2ec974505aada86b3b2022abb4382b0d357c56fb99c82d3f18abc6a",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "top_p": 1,
+    "num_ctx": 4096,
+    "num_predict": 512,
+    "think": false,
+    "context_budget_tokens": 3000
+  },
+  "evaluation_status": "Seleção usando somente calibrações e piloto; respostas finais não serão usadas para ajuste do juiz.",
+  "human_independent_validation": false
+}
